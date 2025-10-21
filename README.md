@@ -1,7 +1,7 @@
 # Cody Weaver
-_Director of Security & Compliance | AI Security Leader | Cloud Security Architect_
+_Director of Security & GRC | GRC Engineer_
 
-> A seasoned cybersecurity leader applying a non-traditional approach, rooted in U.S. Marine Corps strategic advisement, to build and automate modern GRC and cloud security programs.
+> A "build-first" cybersecurity leader who applies a GRC Engineering mindset to complex compliance. I bridge the gap between high-level strategy (FedRAMP, ISO 42001) and hands-on, automated solutions, all rooted in a U.S. Marine Corps "Advisor's Mindset" of enabling, not enforcing.
 
 [LinkedIn](https://www.linkedin.com/in/aaroncodyweaver/) | [GitHub](https://github.com/codyweaver) | [Email](mailto:cody.weaver@example.com)
 
@@ -17,10 +17,10 @@ My experience as a U.S. Marine Corps Foreign Police Advisor/Trainer shaped my co
 
 | Pillar | Description | Proof Points |
 | :--- | :--- | :--- |
-| **GRC & Compliance Automation** | Architecting automated evidence collection workflows and real-time compliance dashboards to move beyond manual audits. | - Reduced audit findings by 40% through proactive control implementation.<br>- Yielded 30% in time savings through automation for repetitive tasks.<br>- Deep expertise in FedRAMP, SOC 2, PCI DSS, GDPR, HIPAA. |
+| **GRC Engineering (GRC as Code)** | Architecting automated evidence collection workflows and real-time compliance dashboards to move beyond manual audits. | - Reduced audit findings by 40% through proactive control implementation.<br>- Yielded 30% in time savings through automation for repetitive tasks.<br>- Deep expertise in FedRAMP, SOC 2, PCI DSS, GDPR, HIPAA. |
 | **Secure Cloud Architecture** | Designing and implementing secure, resilient, multi-cloud strategies for enterprise systems (AWS, Azure, GCP). | - Led and directed a team of security architects to develop and implement a cloud security strategy for our FedRAMP platform in AWS.<br>- Functioned as the primary SME for Cloud Security leading architecture reviews and threat modeling. |
 | **AI-Driven Security & Risk Management** | Passionate about guiding organizations in securing AI/ML initiatives and providing expert consultation on emerging, AI-driven risks. | **Ideas to Explore:**<br>- Log_Crawler (LLM-based log analysis)<br>- DPIA AI Copilot (AI-assisted privacy assessments) |
-| **Strategic Leadership & Mentorship** | Applying military training principles to build resilient, high-performing security teams and enhance the overall security posture through effective training and policy management. | - Experience in advisor/mentor roles with the U.S. Marine Corps, building partner force capacity through instruction and development.<br>- Developed leadership potential at all ranks with targeted programs. |
+| **Strategic Leadership & Mentorship** | Applying military training principles to build resilient, high-performing security teams and enhance the overall security posture through effective training and policy management. This is the "engineer-to-engineer" philosophy in practice. My goal is not to be a blocker but to 'build partner capacity,' mentoring teams to own their security and move faster. | - Experience in advisor/mentor roles with the U.S. Marine Corps, building partner force capacity through instruction and development.<br>- Developed leadership potential at all ranks with targeted programs. |
 
 ---
 
