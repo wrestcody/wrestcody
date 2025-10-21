@@ -31,3 +31,9 @@ My approach includes three core pillars:
 ## Conclusion
 
 Enabling the secure and compliant adoption of artificial intelligence in the federal space is my core strength and passion. It is a challenge that requires a blend of deep technical expertise, a forward-looking approach to risk management, and the ability to communicate complex concepts with clarity and confidence. By architecting for provable safety, we can unlock the immense potential of AI for the federal government while upholding the highest standards of security and compliance.
+
+## The Next Frontier of GRC Engineering
+
+The GRC Engineering movement is about building tools to solve compliance problems—using AI as a 'member of the team.' My work represents the other half of the challenge: **securing the AI itself.**
+
+My experience in getting AI workloads authorized for FedRAMP and implementing the ISO 42001 AI management standard is the next frontier of this discipline. It proves I can not only *use* AI to build solutions but also *govern and secure* the most advanced AI systems, enabling companies like Anthropic to innovate safely in the most highly regulated environments.
