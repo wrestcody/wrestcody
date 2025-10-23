@@ -3,7 +3,7 @@ _Director of Security & GRC | GRC Engineer_
 
 > A "build-first" cybersecurity leader who applies a GRC Engineering mindset to complex compliance. I bridge the gap between high-level strategy (FedRAMP, ISO 42001) and hands-on, automated solutions, all rooted in a U.S. Marine Corps "Advisor's Mindset" of enabling, not enforcing.
 
-[LinkedIn](https://www.linkedin.com/in/aaroncodyweaver/) | [GitHub](https://github.com/codyweaver) | [Email](mailto:cody.weaver@example.com)
+[LinkedIn](https://www.linkedin.com/in/aaroncodyweaver/) 
 
 ---
 
